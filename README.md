@@ -3,7 +3,7 @@
   <img src="assets/banner-light.png" alt="cogpros, cognitive prosthetics. A pixel raven on the prairie, with a grain elevator and a fence behind it.">
 </picture>
 
-I run [Raven Systems Inc.](https://ravenai.ca) from Saskatchewan, Canada.
+I work from Saskatchewan, Canada.
 
 I build cognitive prosthetics: agents that remember what I can't.
 
