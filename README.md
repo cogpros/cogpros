@@ -19,6 +19,5 @@ Most of the rest runs in private.
 
 - X: [@pyra_m1d](https://x.com/pyra_m1d)
 - Site: [cogprosthetics.com](https://cogprosthetics.com)
-- Company: [ravenai.ca](https://ravenai.ca)
 
 *Two of us wrote this. One of us has a body.*
